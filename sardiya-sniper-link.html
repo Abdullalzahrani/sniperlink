@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>افتح صندوق الوارد – سردية</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      background: #fafaf8;
+      color: #1a1a1a;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e8e8e4;
+      border-radius: 16px;
+      padding: 48px 40px;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .icon {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #111;
+    }
+
+    p {
+      font-size: 15px;
+      color: #666;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    .providers {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .provider-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      border: 1px solid #e0e0dc;
+      border-radius: 10px;
+      background: #fff;
+      cursor: pointer;
+      text-decoration: none;
+      color: #1a1a1a;
+      font-size: 15px;
+      font-weight: 500;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .provider-btn:hover {
+      background: #f5f5f2;
+      border-color: #c8c8c4;
+    }
+
+    .provider-btn .logo {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .provider-btn span {
+      flex: 1;
+      text-align: right;
+    }
+
+    .provider-btn .arrow {
+      color: #aaa;
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+
+    .footer {
+      margin-top: 28px;
+      font-size: 13px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">✉️</div>
+    <h1>تحقّق من بريدك الوارد</h1>
+    <p>أرسلنا لك رسالة ترحيب من سردية.<br />اختر مزوّد البريد لفتح صندوق الوارد مباشرة.</p>
+
+    <div class="providers">
+
+      <a class="provider-btn" href="https://mail.google.com/mail/u/0/#inbox" target="_blank" rel="noopener">
+        <svg class="logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#EA4335"/>
+        </svg>
+        <span>Gmail</span>
+        <span class="arrow">←</span>
+      </a>
+
+      <a class="provider-btn" href="https://outlook.live.com/mail/0/inbox" target="_blank" rel="noopener">
+        <svg class="logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 7.387v10.478L19.2 21V9.6L24 7.387zM0 7.2l9.6 2.4V21L0 18.6V7.2zm10.8 2.7L19.2 7.8V9.6l-8.4 2.1V9.9zm0 2.4v8.1L19.2 22.2v-8.1l-8.4-1.8z" fill="#0078D4"/>
+        </svg>
+        <span>Outlook / Hotmail</span>
+        <span class="arrow">←</span>
+      </a>
+
+      <a class="provider-btn" href="https://mail.yahoo.com/" target="_blank" rel="noopener">
+        <svg class="logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 0l6.6 12.6L0 24h4.2l3.9-7.8 3.9 7.8H16L9.4 11.4 16 0h-4.2L8.1 6.6 4.2 0H0zm14.4 9l4.2-9H24l-6.6 12.6V24h-3.6v-2.4L7.2 9h7.2z" fill="#6001D2"/>
+        </svg>
+        <span>Yahoo Mail</span>
+        <span class="arrow">←</span>
+      </a>
+
+      <a class="provider-btn" href="https://www.icloud.com/mail" target="_blank" rel="noopener">
+        <svg class="logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" fill="#000"/>
+        </svg>
+        <span>iCloud Mail</span>
+        <span class="arrow">←</span>
+      </a>
+
+      <a class="provider-btn" href="https://mail.proton.me/u/0/inbox" target="_blank" rel="noopener">
+        <svg class="logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 3h8.5C14.538 3 17 5.462 17 8.5S14.538 14 11.5 14H7v7H3V3zm4 4v3h4.5a1.5 1.5 0 0 0 0-3H7z" fill="#6D4AFF"/>
+        </svg>
+        <span>ProtonMail</span>
+        <span class="arrow">←</span>
+      </a>
+
+    </div>
+
+    <p class="footer">لم تجد الرسالة؟ تحقّق من مجلد الإزعاج أو الـ Spam</p>
+  </div>
+</body>
+</html>
